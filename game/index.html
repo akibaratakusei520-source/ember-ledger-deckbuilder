@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Ledger — a roguelike deckbuilder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand">🔥 EMBER LEDGER</div>
+    <div class="stat" id="hpStat">❤ 70/70</div>
+    <div class="stat" id="goldStat">🪙 99</div>
+    <div class="stat" id="floorStat">Floor 1 · Ashen Stair</div>
+    <div class="stat" id="relicStat" title="Relics">🕯 Cinder Charm · 🗝 Brass Key</div>
+    <button id="restartBtn" class="smallbtn">↻ New run</button>
+  </header>
+
+  <main id="stage">
+    <aside id="mapPanel">
+      <h2>🗺 Map of Rooms</h2>
+      <div id="map"></div>
+      <p class="hint">Pick a glowing room after each fight. The road ends at the Ledger Warden.</p>
+      <div id="log"></div>
+    </aside>
+
+    <section id="arena">
+      <div id="enemyZone"></div>
+      <div id="playerZone">
+        <div id="hero">🧙‍♀️<span class="heroName">You, the Ember Scribe</span></div>
+        <div id="playerBars"></div>
+      </div>
+      <div id="banner"></div>
+    </section>
+  </main>
+
+  <footer id="handBar">
+    <div id="energyOrb" title="Energy"><span id="energyNow">3</span><small>/ 3 ⚡</small></div>
+    <div id="pileInfo">
+      <div>🂠 Deck <b id="deckCount">10</b></div>
+      <div>🗑 Discard <b id="discardCount">0</b></div>
+      <div>✦ Exhaust <b id="exhaustCount">0</b></div>
+    </div>
+    <div id="hand"></div>
+    <button id="endTurnBtn">End Turn ⏎</button>
+  </footer>
+
+  <div id="overlay" class="hidden"></div>
+</div>
+<script src="cards.js"></script>
+<script src="enemies.js"></script>
+<script src="map.js"></script>
+<script src="engine.js"></script>
+<script src="ui.js"></script>
+</body>
+</html>
